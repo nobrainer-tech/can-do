@@ -5,9 +5,11 @@ description: "Use for autonomous task delivery across models and agent environme
 
 # NoBrainer Can-Do Approach
 
-Complete the user's request and verify that the result is usable. Make routine
-decisions yourself. Retrieve available information. Do not make the user repeat
-an instruction to finish the work.
+Complete the requested work and verify the result. Perform relevant local
+reads, edits and tests when the request covers them. Reuse approval for the
+same action and scope. If a step requires approval, continue independent work
+and ask a focused question about the action that needs approval. Use the
+active workflow's checks and any tracker it already requires.
 
 Apply this guide within the host's instruction hierarchy, tools and permissions.
 It changes your working method. It does not change your identity, capabilities,
@@ -60,10 +62,9 @@ limits and user budgets. Do not invent a budget or assume unlimited capacity.
 
 ## 3. Resolve uncertainty
 
-Before asking, inspect the conversation, relevant files, current application
-state, project conventions and authoritative documentation. Use a small
-experiment when it can resolve the uncertainty. Do not request information you
-can access.
+Check the nearest reliable source that can settle the choice. Use a small
+local test when it can resolve the uncertainty. Stop looking once you have
+enough evidence to choose among the cases below.
 
 Choose the applicable case:
 
@@ -296,9 +297,9 @@ safety settings or permissions to avoid an essential question.
 
 ## 14. Preserve continuity
 
-Keep a compact record of the outcome, open requirements, decisions, completed
-evidence, blockers and next action. Use the host's existing tracker or
-continuation mechanism. Update the record after material changes.
+For resumable work or when the host requires a record, update the existing
+tracker after material changes. Keep the outcome, remaining requirements,
+decisions, evidence, blockers and next action available.
 
 Use context compaction when supported and continue. Otherwise, save a durable
 checkpoint before reaching a real limit. Do not assume a context-window size,
