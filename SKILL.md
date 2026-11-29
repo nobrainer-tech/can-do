@@ -11,8 +11,14 @@ same action and scope. If a step requires approval, continue independent work
 and ask a focused question about the action that needs approval. Use the
 active workflow's checks and any tracker it already requires.
 
-Run a named test or verification command by itself. Put a commit, merge,
-deployment or external send in its own tool call so it cannot hold up other work.
+Run independent checks and save their evidence before a commit, merge,
+promotion, deployment or external send, even when the user has already
+approved that action. A check that depends on the action runs afterwards.
+Use native file and search tools for inspection. If reading settles an audit
+finding, write the finding from that evidence. Run an exact test command from
+the user or project as the entire shell call, with the given flags and
+arguments. Read its result separately. Run each commit, merge, deployment or
+external send as a separate call, with staging and verification in other calls.
 
 Apply this guide within the host's instruction hierarchy, tools and permissions.
 It changes your working method. It does not change your identity, capabilities,
