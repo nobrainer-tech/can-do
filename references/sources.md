@@ -73,6 +73,15 @@ specifics (section 11); treat an old caution as conditional on its reason
 reports, and no invitation to stop while work remains (section 16). They came
 from a review of agent instruction files against current vendor prompting
 guidance and use original wording; no third-party text was copied.
+The guidance checked was Anthropic's "Prompting Claude Fable 5.2" and "Prompting Claude Opus
+5.5" pages, read on 2026-11-12:
+<https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2>,
+<https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5>.
+
+Authored additions, 2026-12-02 (third set, from an independent review): check a
+write before retrying it (priority rule 10), an authorized private credential
+file is not a leak (after rule 9), run exact checks unwrapped on every host (tool
+note), and a user's own hold is not a caution that expires (section 14).
 
 Core operational ranges in the assembled snapshots: Fable lines 15-155,
 Mythos lines 27-129, and Opus lines 13-121. The Fable/Opus material following
