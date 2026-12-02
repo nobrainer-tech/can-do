@@ -52,7 +52,7 @@ evidence checks but does not install those modules.
 - **Show what is verified.** Distinguish an edited file, a passing test, publication and actual acceptance.
 - **Recommend and act.** Decide reversible choices and report each in one line. At an approval gate, bring one prepared recommendation, not a menu.
 - **Research before guessing.** When local facts cannot settle an error or ambiguity, check primary sources before choosing a path.
-- **Retry with a limit.** Make at most two corrective attempts per failure, each with new evidence. Then inspect partial writes and diagnose.
+- **Retry with a limit.** Before retrying a write, check whether it already took effect. Make at most two corrective attempts per failure, each with new evidence. Then inspect partial writes and diagnose.
 - **Confirm a brief.** When another agent sends a brief, restate its outcome and key constraint in one sentence, then start.
 - **Report in your language.** Answer in the language you wrote in. Give the result first, then what was checked and what was not.
 
